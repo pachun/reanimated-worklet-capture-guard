@@ -1,5 +1,7 @@
 # reanimated-worklet-capture-guard
 
+[![npm](https://img.shields.io/npm/v/reanimated-worklet-capture-guard)](https://www.npmjs.com/package/reanimated-worklet-capture-guard)
+
 Fails your tests when a Reanimated worklet captures a React element (which crashes on a device).
 
 ## Install
@@ -8,19 +10,15 @@ Fails your tests when a Reanimated worklet captures a React element (which crash
 npm i -D reanimated-worklet-capture-guard
 ```
 
-`babel.config.js`
-
 ```js
+// babel.config.js
 overrides: [
   {
-    test: file => !file.includes("/node_modules/"),
+    test: (file) => !file.includes("/node_modules/"),
     plugins: [require.resolve("reanimated-worklet-capture-guard/babel")],
   },
-]
-```
+];
 
-`jest.config.js`
-
-```js
-setupFiles: ["reanimated-worklet-capture-guard/jest-setup"]
+// jest.config.js
+setupFiles: ["reanimated-worklet-capture-guard/jest-setup"];
 ```

@@ -4,6 +4,12 @@
   "description": "Fail your tests when a Reanimated worklet captures a React element (which crashes on a device).",
   "license": "MIT",
   "author": "Nicholas Pachulski",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pachun/reanimated-worklet-capture-guard.git"
+  },
+  "homepage": "https://github.com/pachun/reanimated-worklet-capture-guard#readme",
+  "bugs": "https://github.com/pachun/reanimated-worklet-capture-guard/issues",
   "keywords": [
     "react-native",
     "reanimated",
@@ -20,7 +26,17 @@
     "babel.js",
     "jest-setup.js"
   ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "peerDependencies": {
     "react-native-reanimated": ">=3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0"
   }
 }
