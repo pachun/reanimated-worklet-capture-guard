@@ -30,8 +30,7 @@
     "test": "node --test"
   },
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "peerDependencies": {
     "react-native-reanimated": ">=3"

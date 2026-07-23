@@ -39,5 +39,5 @@ jobs:
           if [ -n "$(npm view "$name@$version" version 2>/dev/null)" ]; then
             echo "$name@$version is already published"
           else
-            npm publish
+            npm publish --provenance
           fi
