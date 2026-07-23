@@ -1,5 +1,5 @@
 {
-  "name": "reanimated-worklet-capture-guard",
+  "name": "@pachun/reanimated-worklet-capture-guard",
   "version": "0.1.0",
   "description": "Fail your tests when a Reanimated worklet captures a React element (which crashes on a device).",
   "license": "MIT",
