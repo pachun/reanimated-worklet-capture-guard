@@ -1,0 +1,26 @@
+{
+  "name": "reanimated-worklet-capture-guard",
+  "version": "0.1.0",
+  "description": "Fail your tests when a Reanimated worklet captures a React element (which crashes on a device).",
+  "license": "MIT",
+  "author": "Nicholas Pachulski",
+  "keywords": [
+    "react-native",
+    "reanimated",
+    "worklet",
+    "gesture-handler",
+    "jest",
+    "babel"
+  ],
+  "exports": {
+    "./babel": "./babel.js",
+    "./jest-setup": "./jest-setup.js"
+  },
+  "files": [
+    "babel.js",
+    "jest-setup.js"
+  ],
+  "peerDependencies": {
+    "react-native-reanimated": ">=3"
+  }
+}
